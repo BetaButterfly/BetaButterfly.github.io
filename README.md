@@ -22,6 +22,6 @@ HTML5 · CSS3 · JavaScript · GitHub Pages
 
 - [LinkedIn](https://www.linkedin.com/in/lesial/)
 - [GitHub](https://github.com/BetaButterfly)
-- [Email](mailto:lesia_r@icloud.com)
+
 
 Open to remote opportunities.
