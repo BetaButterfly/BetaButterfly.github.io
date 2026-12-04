@@ -396,8 +396,8 @@
 
             <div class="actions">
 
-                <a class="button" href="mailto:bhbc222@gmail.com">
-                    Email me
+                <a class="button" href="#" id="email-button">
+                  Email me
                 </a>
 
                 <a class="button secondary"
@@ -427,6 +427,25 @@
         <a href="#top">Back to top ↑</a>
 
     </footer>
+    
+    <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const codes = [
+      98, 104, 98, 99, 50, 50, 50,
+      64,
+      103, 109, 97, 105, 108,
+      46,
+      99, 111, 109
+    ];
+
+    const email = String.fromCharCode(...codes);
+    const button = document.getElementById("email-button");
+
+    if (button) {
+      button.href = "mailto:" + email;
+    }
+  });
+</script>
 
 </body>
 
